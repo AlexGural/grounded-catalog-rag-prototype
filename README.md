@@ -85,7 +85,8 @@ Layered (domain / application / infrastructure / presentation) with dependency i
 and application code depend only on `Protocol` interfaces, never on FastAPI, SQLAlchemy or an LLM
 SDK. Notable choices:
 
-- **Filters + vectors, not pure vector RAG**: only the free-text "vibe" goes through vector search
+- **Filters + vectors (self-query retrieval), not pure vector RAG**: the LLM turns the message
+  into exact filters plus a semantic query; only the free-text "vibe" goes through vector search
   (pgvector, cosine similarity); date, location, price, and radius are always exact SQL `WHERE`
   clauses.
 - **Embedding runs locally** (`BAAI/bge-small-en-v1.5` via `sentence-transformers`, offloaded
