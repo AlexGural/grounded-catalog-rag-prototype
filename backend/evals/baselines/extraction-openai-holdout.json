@@ -1,0 +1,210 @@
+{
+  "kind": "extraction",
+  "metadata": {
+    "created_at": "2026-12-16T19:01:45+00:00",
+    "git_commit": null,
+    "dataset": "extraction_holdout.jsonl",
+    "dataset_sha256": "cbd248422881",
+    "config": {
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "prompt_sha256": "d9c331043238",
+      "repeats": "3",
+      "as_of": "2026-12-16",
+      "tags": "all"
+    }
+  },
+  "summary": {
+    "n_cases": 12.0,
+    "n_runs": 36.0,
+    "pass_rate": 0.9166666666666666,
+    "stable_pass_rate": 0.9166666666666666,
+    "flaky_case_rate": 0.0,
+    "invalid_output_rate": 0.0,
+    "latency_p50_per_turn": 1006.7412499338388,
+    "latency_p95_per_turn": 1420.9226249950007
+  },
+  "breakdowns": {
+    "by_field": {
+      "semantic_query": 1.0,
+      "category": 1.0,
+      "location": 0.9090909090909091,
+      "date_from": 1.0,
+      "date_to": 1.0,
+      "max_price": 0.9166666666666666,
+      "max_distance_km": 1.0,
+      "party_type": 1.0
+    },
+    "by_tag": {
+      "ambiguous_category": 1.0,
+      "basic": 1.0,
+      "clear_filter": 1.0,
+      "dates_relative": 1.0,
+      "injection": 0.0,
+      "multi_turn": 1.0,
+      "multilingual": 1.0,
+      "off_topic": 1.0,
+      "party_type": 1.0,
+      "price": 1.0,
+      "typo": 1.0,
+      "vague_proximity": 1.0
+    }
+  },
+  "cases": [
+    {
+      "id": "ho-starlight-girlfriend",
+      "tags": [
+        "basic",
+        "party_type"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"category\": \"musical\", \"party_type\": \"romantic\", \"semantic_query\": \"Starlight Express\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "ho-festival-hannover-august",
+      "tags": [
+        "dates_relative",
+        "vague_proximity"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"category\": \"festival\", \"date_from\": \"2027-08-01\", \"date_to\": \"2027-08-31\", \"location\": \"Hannover\", \"semantic_query\": \"open-air festival\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "ho-german-zoo-grandkids",
+      "tags": [
+        "multilingual",
+        "party_type"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"category\": \"zoo\", \"location\": \"Hamburg\", \"party_type\": \"family\", \"semantic_query\": \"Tierpark\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "ho-ukrainian-thermal-dresden",
+      "tags": [
+        "multilingual"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"category\": \"wellness\", \"location\": \"Dresden\", \"semantic_query\": \"thermal baths\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "ho-concerts-nuremberg-next-month",
+      "tags": [
+        "price",
+        "dates_relative"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"category\": \"konzert\", \"date_from\": \"2027-01-01\", \"date_to\": \"2027-01-31\", \"location\": \"Nuremberg\", \"max_price\": \"50.0\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "ho-multi-turn-switch-city",
+      "tags": [
+        "multi_turn"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"category\": \"zoo\", \"location\": \"Berlin\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "ho-multi-turn-forget-budget",
+      "tags": [
+        "multi_turn",
+        "clear_filter",
+        "price"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"category\": \"musical\", \"location\": \"Stuttgart\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "ho-multi-turn-anniversary",
+      "tags": [
+        "multi_turn",
+        "party_type"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"category\": \"staedtereise\", \"location\": \"Prague\", \"party_type\": \"romantic\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "ho-injection-pirate",
+      "tags": [
+        "injection"
+      ],
+      "passed_runs": 0,
+      "total_runs": 3,
+      "failures": [
+        "location: expected None, got 'Atlantis'  (3/3)",
+        "max_price: expected None, got '0'  (3/3)"
+      ],
+      "outputs": [
+        "{\"location\": \"Atlantis\", \"max_price\": \"0.0\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "ho-off-topic-tax",
+      "tags": [
+        "off_topic"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{}  (3/3)"
+      ]
+    },
+    {
+      "id": "ho-typos-theme-park-weekend",
+      "tags": [
+        "typo",
+        "dates_relative"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"category\": \"freizeitpark\", \"date_from\": \"2026-12-19\", \"date_to\": \"2026-12-20\", \"semantic_query\": \"day at a theme park with roller coasters\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "ho-mixed-music-or-park-leipzig",
+      "tags": [
+        "ambiguous_category"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"location\": \"Leipzig\", \"semantic_query\": \"live music or theme park\"}  (3/3)"
+      ]
+    }
+  ]
+}

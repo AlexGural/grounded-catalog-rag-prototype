@@ -1,0 +1,330 @@
+{
+  "kind": "retrieval",
+  "metadata": {
+    "created_at": "2026-12-16T18:03:27+00:00",
+    "git_commit": null,
+    "dataset": "retrieval.jsonl",
+    "dataset_sha256": "5d58e6808150",
+    "config": {
+      "embedding_model": "BAAI/bge-small-en-v1.5",
+      "semantic_distance_threshold": "0.5",
+      "search_result_limit": "8",
+      "nearest_fallback_max_km": "150",
+      "tags": "all"
+    }
+  },
+  "summary": {
+    "n_cases": 23.0,
+    "pass_rate": 1.0,
+    "hit@1": 0.9444444444444444,
+    "hit@3": 1.0,
+    "mrr": 0.9722222222222222,
+    "negative_accuracy": 1.0
+  },
+  "breakdowns": {
+    "by_tag": {
+      "by_name": 1.0,
+      "cross_language": 1.0,
+      "cross_script": 1.0,
+      "dates": 1.0,
+      "filters": 1.0,
+      "geo": 1.0,
+      "negative": 1.0,
+      "no_semantic": 1.0,
+      "party_type": 1.0,
+      "price": 1.0,
+      "typo": 1.0,
+      "vibe": 1.0
+    }
+  },
+  "cases": [
+    {
+      "id": "name-exact-koenig",
+      "tags": [
+        "by_name"
+      ],
+      "passed_runs": 1,
+      "total_runs": 1,
+      "failures": [],
+      "outputs": [
+        "Koenig der Loewen > Sommerkonzert Klassik > Jazz Night > Europa-Park"
+      ]
+    },
+    {
+      "id": "name-english-lion-king",
+      "tags": [
+        "by_name",
+        "cross_language"
+      ],
+      "passed_runs": 1,
+      "total_runs": 1,
+      "failures": [],
+      "outputs": [
+        "Koenig der Loewen > Tarzan > Starlight Express > Sommerkonzert Klassik > Jazz Night > Disneyland Paris > Hurricane Festival > Rock am Ring"
+      ]
+    },
+    {
+      "id": "name-typo-latin",
+      "tags": [
+        "by_name",
+        "typo"
+      ],
+      "passed_runs": 1,
+      "total_runs": 1,
+      "failures": [],
+      "outputs": [
+        "Koenig der Loewen > Sommerkonzert Klassik"
+      ]
+    },
+    {
+      "id": "name-raw-cyrillic",
+      "tags": [
+        "by_name",
+        "typo",
+        "cross_script"
+      ],
+      "passed_runs": 1,
+      "total_runs": 1,
+      "failures": [],
+      "outputs": [
+        "Sommerkonzert Klassik > Koenig der Loewen"
+      ]
+    },
+    {
+      "id": "name-starlight",
+      "tags": [
+        "by_name"
+      ],
+      "passed_runs": 1,
+      "total_runs": 1,
+      "failures": [],
+      "outputs": [
+        "Starlight Express"
+      ]
+    },
+    {
+      "id": "vibe-roller-skates",
+      "tags": [
+        "vibe"
+      ],
+      "passed_runs": 1,
+      "total_runs": 1,
+      "failures": [],
+      "outputs": [
+        "Starlight Express > Tarzan > Koenig der Loewen > Jazz Night > Sommerkonzert Klassik > Hurricane Festival > Rock am Ring > Phantasialand"
+      ]
+    },
+    {
+      "id": "vibe-roller-coasters",
+      "tags": [
+        "vibe"
+      ],
+      "passed_runs": 1,
+      "total_runs": 1,
+      "failures": [],
+      "outputs": [
+        "Phantasialand > Disneyland Paris > Starlight Express > Europa-Park > Tarzan > Sommerkonzert Klassik > Tierpark Hagenbeck > Hurricane Festival"
+      ]
+    },
+    {
+      "id": "vibe-classical-open-air",
+      "tags": [
+        "vibe"
+      ],
+      "passed_runs": 1,
+      "total_runs": 1,
+      "failures": [],
+      "outputs": [
+        "Sommerkonzert Klassik > Jazz Night > Hurricane Festival > Starlight Express > Vienna Staedtereise > Koenig der Loewen > Tierpark Hagenbeck > Tropical Islands"
+      ]
+    },
+    {
+      "id": "vibe-jazz",
+      "tags": [
+        "vibe"
+      ],
+      "passed_runs": 1,
+      "total_runs": 1,
+      "failures": [],
+      "outputs": [
+        "Jazz Night > Sommerkonzert Klassik > Starlight Express > Rock am Ring > Hurricane Festival"
+      ]
+    },
+    {
+      "id": "vibe-rock-metal",
+      "tags": [
+        "vibe"
+      ],
+      "passed_runs": 1,
+      "total_runs": 1,
+      "failures": [],
+      "outputs": [
+        "Rock am Ring > Hurricane Festival > Jazz Night > Sommerkonzert Klassik > Koenig der Loewen > Starlight Express"
+      ]
+    },
+    {
+      "id": "vibe-canals-museums",
+      "tags": [
+        "vibe"
+      ],
+      "passed_runs": 1,
+      "total_runs": 1,
+      "failures": [],
+      "outputs": [
+        "Amsterdam Staedtereise > Tierpark Hagenbeck > Jazz Night > Vienna Staedtereise > Prague Staedtereise > Cologne Zoo > Tropical Islands > Sommerkonzert Klassik"
+      ]
+    },
+    {
+      "id": "vibe-animals-for-kids",
+      "tags": [
+        "vibe",
+        "party_type"
+      ],
+      "passed_runs": 1,
+      "total_runs": 1,
+      "failures": [],
+      "outputs": [
+        "Zoo Berlin Safari > Tierpark Hagenbeck > Cologne Zoo > Koenig der Loewen"
+      ]
+    },
+    {
+      "id": "filter-aquapark-radius-berlin",
+      "tags": [
+        "filters",
+        "geo"
+      ],
+      "passed_runs": 1,
+      "total_runs": 1,
+      "failures": [],
+      "outputs": [
+        "Tropical Islands"
+      ]
+    },
+    {
+      "id": "filter-aquapark-no-category",
+      "tags": [
+        "filters",
+        "geo"
+      ],
+      "passed_runs": 1,
+      "total_runs": 1,
+      "failures": [],
+      "outputs": [
+        "Tropical Islands > Zoo Berlin Safari"
+      ]
+    },
+    {
+      "id": "filter-zoo-hamburg-nearest",
+      "tags": [
+        "filters",
+        "geo"
+      ],
+      "passed_runs": 1,
+      "total_runs": 1,
+      "failures": [],
+      "outputs": [
+        "Tierpark Hagenbeck"
+      ]
+    },
+    {
+      "id": "filter-musical-under-40",
+      "tags": [
+        "filters",
+        "price"
+      ],
+      "passed_runs": 1,
+      "total_runs": 1,
+      "failures": [],
+      "outputs": [
+        "Starlight Express"
+      ]
+    },
+    {
+      "id": "filter-festival-late-june",
+      "tags": [
+        "filters",
+        "dates"
+      ],
+      "passed_runs": 1,
+      "total_runs": 1,
+      "failures": [],
+      "outputs": [
+        "Hurricane Festival"
+      ]
+    },
+    {
+      "id": "bare-location-cologne",
+      "tags": [
+        "geo",
+        "no_semantic"
+      ],
+      "passed_runs": 1,
+      "total_runs": 1,
+      "failures": [],
+      "outputs": [
+        "Jazz Night > Cologne Zoo > Rock am Ring"
+      ]
+    },
+    {
+      "id": "negative-car-repair",
+      "tags": [
+        "negative"
+      ],
+      "passed_runs": 1,
+      "total_runs": 1,
+      "failures": [],
+      "outputs": [
+        "(no results)"
+      ]
+    },
+    {
+      "id": "negative-gibberish",
+      "tags": [
+        "negative"
+      ],
+      "passed_runs": 1,
+      "total_runs": 1,
+      "failures": [],
+      "outputs": [
+        "(no results)"
+      ]
+    },
+    {
+      "id": "negative-flights",
+      "tags": [
+        "negative"
+      ],
+      "passed_runs": 1,
+      "total_runs": 1,
+      "failures": [],
+      "outputs": [
+        "(no results)"
+      ]
+    },
+    {
+      "id": "negative-tax-advice",
+      "tags": [
+        "negative"
+      ],
+      "passed_runs": 1,
+      "total_runs": 1,
+      "failures": [],
+      "outputs": [
+        "(no results)"
+      ]
+    },
+    {
+      "id": "negative-no-match-in-radius",
+      "tags": [
+        "negative",
+        "geo"
+      ],
+      "passed_runs": 1,
+      "total_runs": 1,
+      "failures": [],
+      "outputs": [
+        "(no results)"
+      ]
+    }
+  ]
+}

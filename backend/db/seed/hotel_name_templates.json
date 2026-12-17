@@ -1,0 +1,50 @@
+[
+  {
+    "name": "{city} Grand Hotel",
+    "description": "A grand, classic hotel in {city} with an elegant lobby and formal service — a polished choice for a special occasion."
+  },
+  {
+    "name": "Hotel {city} Central",
+    "description": "Right in the heart of {city}, steps from shops and restaurants — convenient, lively, and always close to the action."
+  },
+  {
+    "name": "{city} Boutique Suites",
+    "description": "A small, design-forward boutique hotel in {city} with individually styled rooms — intimate and stylish rather than big and busy."
+  },
+  {
+    "name": "Park Hotel {city}",
+    "description": "Set beside a green park on the edge of {city}, with quiet, tree-lined mornings — a calm, nature-adjacent stay away from traffic noise."
+  },
+  {
+    "name": "{city} Riverside Inn",
+    "description": "On the riverbank in {city} with water views from many rooms — peaceful evenings by the river, popular with families wanting a quiet stay near the water."
+  },
+  {
+    "name": "Altstadt Hotel {city}",
+    "description": "A historic hotel in {city}'s old town, among cobblestone streets and centuries-old architecture — full of old-world charm and character."
+  },
+  {
+    "name": "{city} Plaza",
+    "description": "A modern, central hotel in {city} built for efficiency — fast check-in, reliable Wi-Fi, and easy access for business travelers on tight schedules."
+  },
+  {
+    "name": "Hotel Alpenblick {city}",
+    "description": "On the quiet outskirts of {city} with mountain views and fresh air — a tranquil retreat for guests who want distance from the city center."
+  },
+  {
+    "name": "{city} Garden Lodge",
+    "description": "Surrounded by private gardens just outside {city}, this lodge is a quiet, nature-focused retreat — ideal for families wanting calm over nightlife."
+  },
+  {
+    "name": "Hotel Zur Post {city}",
+    "description": "A cozy, traditional hotel in {city} with old-fashioned German hospitality — warm, familiar, and unpretentious."
+  },
+  {
+    "name": "{city} Business Suites",
+    "description": "Purpose-built for business trips to {city}, with well-connected transit links and efficient service — minimal fuss, maximum productivity."
+  },
+  {
+    "name": "Hotel am Markt {city}",
+    "description": "Right on {city}'s market square, in the middle of the liveliest part of town — energetic, social, and never far from a café or market stall."
+  }
+]

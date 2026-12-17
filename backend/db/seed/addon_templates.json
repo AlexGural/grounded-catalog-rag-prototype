@@ -1,0 +1,28 @@
+[
+  { "name": "Couples Spa Evening", "description": "A romantic spa treatment for two with sparkling wine.", "price": "89.00", "party_type": "romantic" },
+  { "name": "Champagne & Flowers in Room", "description": "Chilled champagne and fresh flowers waiting in your room.", "price": "59.00", "party_type": "romantic" },
+  { "name": "Private Thermal Cabana", "description": "A private cabana for two, ideal for couples.", "price": "79.00", "party_type": "romantic" },
+  { "name": "Candlelit Dinner", "description": "A romantic candlelit dinner for two.", "price": "95.00", "party_type": "romantic" },
+  { "name": "Opera Night Package", "description": "Tickets to a local show plus a pre-show dinner for two.", "price": "120.00", "party_type": "romantic" },
+  { "name": "Couples Massage Ritual", "description": "A side-by-side 60-minute massage for two in a private suite.", "price": "110.00", "party_type": "romantic" },
+  { "name": "Sunset Rooftop Dinner", "description": "A private table for two on the rooftop terrace at sunset.", "price": "135.00", "party_type": "romantic" },
+  { "name": "Late Checkout for Two", "description": "A relaxed 2pm checkout so mornings aren't rushed.", "price": "25.00", "party_type": "romantic" },
+
+  { "name": "Kids Welcome Pack", "description": "Welcome gift and activity pack for children.", "price": "15.00", "party_type": "family" },
+  { "name": "Family Room Upgrade", "description": "Upgrade to a larger room with space for the whole family.", "price": "35.00", "party_type": "family" },
+  { "name": "Family Fun Pool Pass", "description": "Extra pool-day pass with slides for kids and parents.", "price": "25.00", "party_type": "family" },
+  { "name": "Bike Rental for Kids & Parents", "description": "Bikes sized for both kids and parents to explore the city.", "price": "22.00", "party_type": "family" },
+  { "name": "Family Breakfast Buffet", "description": "Extended breakfast buffet with a kids' corner.", "price": "20.00", "party_type": "family" },
+  { "name": "In-Room Toy & Games Box", "description": "A box of toys, board games, and coloring books delivered to your room.", "price": "18.00", "party_type": "family" },
+  { "name": "Babysitting Service (2 hrs)", "description": "A vetted babysitter for two hours so parents get a break.", "price": "40.00", "party_type": "family" },
+  { "name": "Kids Club Day Pass", "description": "A full day of supervised activities and games for children at the hotel's kids club.", "price": "16.00", "party_type": "family" },
+
+  { "name": "Business Express Check-in", "description": "Skip the line with a dedicated express check-in desk.", "price": "12.00", "party_type": "business" },
+  { "name": "Late Checkout & Luggage Storage", "description": "Extra time before departure plus secure luggage storage.", "price": "18.00", "party_type": "business" },
+  { "name": "Airport Transfer", "description": "Private transfer between the airport and the hotel.", "price": "45.00", "party_type": "business" },
+  { "name": "Airport Limousine Transfer", "description": "A private limousine transfer, popular with business travelers.", "price": "65.00", "party_type": "business" },
+  { "name": "Meeting Room Day Pass", "description": "A quiet meeting room with wifi and coffee service for the day.", "price": "40.00", "party_type": "business" },
+  { "name": "Printing & Business Center Access", "description": "Full-day access to printing, scanning, and a dedicated business desk.", "price": "15.00", "party_type": "business" },
+  { "name": "Early Breakfast for Travelers", "description": "A grab-and-go breakfast available from 5am for early departures.", "price": "10.00", "party_type": "business" },
+  { "name": "Same-Day Laundry Service", "description": "Suits and shirts pressed and returned within the same business day.", "price": "28.00", "party_type": "business" }
+]

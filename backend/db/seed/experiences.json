@@ -1,0 +1,172 @@
+[
+  {
+    "title": "Europa-Park",
+    "category": "freizeitpark",
+    "city": "Rust",
+    "venue": "Europa-Park Resort",
+    "date_from": "2026-01-01",
+    "date_to": "2026-12-31",
+    "price_from": "54.00",
+    "description": "Germany's largest theme park with European-themed lands and thrill rides."
+  },
+  {
+    "title": "Phantasialand",
+    "category": "freizeitpark",
+    "city": "Bruehl",
+    "venue": "Phantasialand",
+    "date_from": "2026-03-01",
+    "date_to": "2026-11-01",
+    "price_from": "46.00",
+    "description": "Immersive theme park known for Taron and Black Mamba roller coasters."
+  },
+  {
+    "title": "Disneyland Paris",
+    "category": "freizeitpark",
+    "city": "Paris",
+    "venue": "Disneyland Paris Resort",
+    "date_from": "2026-01-01",
+    "date_to": "2026-12-31",
+    "price_from": "65.00",
+    "description": "Classic Disney theme park experience for the whole family."
+  },
+  {
+    "title": "Koenig der Loewen",
+    "category": "musical",
+    "city": "Hamburg",
+    "venue": "Stage Theater im Hafen",
+    "date_from": "2026-01-01",
+    "date_to": "2026-12-31",
+    "price_from": "49.00",
+    "description": "The Lion King musical - vivid costumes, puppetry, and African-inspired music."
+  },
+  {
+    "title": "Starlight Express",
+    "category": "musical",
+    "city": "Bochum",
+    "venue": "Starlight Express Theater",
+    "date_from": "2026-01-01",
+    "date_to": "2026-12-31",
+    "price_from": "39.00",
+    "description": "High-energy musical performed entirely on roller skates."
+  },
+  {
+    "title": "Tarzan",
+    "category": "musical",
+    "city": "Stuttgart",
+    "venue": "SI-Centrum",
+    "date_from": "2026-04-01",
+    "date_to": "2026-10-31",
+    "price_from": "42.00",
+    "description": "Aerial acrobatics and jungle adventure musical based on the Disney film."
+  },
+  {
+    "title": "Tropical Islands",
+    "category": "wellness",
+    "city": "Krausnick",
+    "venue": "Tropical Islands Resort",
+    "date_from": "2026-01-01",
+    "date_to": "2026-12-31",
+    "price_from": "44.90",
+    "description": "Indoor tropical rainforest dome with lagoon, sauna world, and beach."
+  },
+  {
+    "title": "Amsterdam Staedtereise",
+    "category": "staedtereise",
+    "city": "Amsterdam",
+    "venue": "Amsterdam City Break",
+    "date_from": "2026-01-01",
+    "date_to": "2026-12-31",
+    "price_from": "199.00",
+    "description": "City break exploring Amsterdam's canals, museums, and cafes."
+  },
+  {
+    "title": "Vienna Staedtereise",
+    "category": "staedtereise",
+    "city": "Vienna",
+    "venue": "Vienna City Break",
+    "date_from": "2026-01-01",
+    "date_to": "2026-12-31",
+    "price_from": "189.00",
+    "description": "Imperial architecture, coffeehouses, and opera in Vienna."
+  },
+  {
+    "title": "Prague Staedtereise",
+    "category": "staedtereise",
+    "city": "Prague",
+    "venue": "Prague City Break",
+    "date_from": "2026-01-01",
+    "date_to": "2026-12-31",
+    "price_from": "159.00",
+    "description": "Fairytale old town, castle, and river views in Prague."
+  },
+  {
+    "title": "Rock am Ring",
+    "category": "festival",
+    "city": "Nuerburg",
+    "venue": "Nuerburgring",
+    "date_from": "2027-06-04",
+    "date_to": "2027-06-06",
+    "price_from": "259.00",
+    "description": "Major rock and metal festival at the Nuerburgring circuit."
+  },
+  {
+    "title": "Hurricane Festival",
+    "category": "festival",
+    "city": "Scheessel",
+    "venue": "Eichenring",
+    "date_from": "2027-06-18",
+    "date_to": "2027-06-20",
+    "price_from": "249.00",
+    "description": "Open-air music festival with rock, indie, and electronic acts."
+  },
+  {
+    "title": "Sommerkonzert Klassik",
+    "category": "konzert",
+    "city": "Munich",
+    "venue": "Olympiapark Munich",
+    "date_from": "2027-07-09",
+    "date_to": "2027-07-09",
+    "price_from": "79.00",
+    "description": "Open-air classical summer concert in the Olympic park."
+  },
+  {
+    "title": "Jazz Night",
+    "category": "konzert",
+    "city": "Cologne",
+    "venue": "Lanxess Arena",
+    "date_from": "2027-05-14",
+    "date_to": "2027-05-14",
+    "price_from": "69.00",
+    "description": "An evening of live jazz with a full band and guest vocalists."
+  },
+  {
+    "title": "Zoo Berlin Safari",
+    "category": "zoo",
+    "city": "Berlin",
+    "venue": "Zoo Berlin",
+    "date_from": "2026-01-01",
+    "date_to": "2026-12-31",
+    "price_from": "22.50",
+    "description": "One of the world's most species-rich zoos in the heart of Berlin."
+  },
+  {
+    "title": "Tierpark Hagenbeck",
+    "category": "zoo",
+    "city": "Hamburg",
+    "venue": "Tierpark Hagenbeck",
+    "date_from": "2026-01-01",
+    "date_to": "2026-12-31",
+    "price_from": "27.00",
+    "description": "Historic open-enclosure zoo, one of the oldest of its kind."
+  },
+  {
+    "title": "Cologne Zoo",
+    "category": "zoo",
+    "city": "Cologne",
+    "venue": "Cologne Zoo",
+    "date_from": "2026-01-01",
+    "date_to": "2026-12-31",
+    "price_from": "23.50",
+    "description": "Riverside zoo with an aquarium and elephant park."
+  }
+]

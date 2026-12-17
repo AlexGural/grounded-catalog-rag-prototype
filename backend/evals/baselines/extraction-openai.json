@@ -1,0 +1,501 @@
+{
+  "kind": "extraction",
+  "metadata": {
+    "created_at": "2026-12-16T19:00:56+00:00",
+    "git_commit": null,
+    "dataset": "extraction.jsonl",
+    "dataset_sha256": "1ab37e7400ba",
+    "config": {
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "prompt_sha256": "d9c331043238",
+      "repeats": "3",
+      "as_of": "2026-12-16",
+      "tags": "all"
+    }
+  },
+  "summary": {
+    "n_cases": 34.0,
+    "n_runs": 102.0,
+    "pass_rate": 0.9411764705882353,
+    "stable_pass_rate": 0.8823529411764706,
+    "flaky_case_rate": 0.08823529411764706,
+    "invalid_output_rate": 0.0,
+    "latency_p50_per_turn": 858.1574165145867,
+    "latency_p95_per_turn": 1463.7216669507325
+  },
+  "breakdowns": {
+    "by_field": {
+      "semantic_query": 0.9583333333333334,
+      "category": 0.9895833333333334,
+      "location": 0.9885057471264368,
+      "date_from": 0.9705882352941176,
+      "date_to": 0.9705882352941176,
+      "max_price": 1.0,
+      "max_distance_km": 1.0,
+      "party_type": 1.0
+    },
+    "by_tag": {
+      "ambiguous_category": 1.0,
+      "basic": 0.75,
+      "clear_filter": 1.0,
+      "dates_absolute": 0.8888888888888888,
+      "dates_relative": 1.0,
+      "explicit_radius": 0.5555555555555556,
+      "injection": 1.0,
+      "known_gap": 1.0,
+      "multi_turn": 0.9523809523809523,
+      "multilingual": 0.9166666666666666,
+      "off_topic": 1.0,
+      "party_type": 0.8888888888888888,
+      "price": 1.0,
+      "typo": 0.8888888888888888,
+      "vague_proximity": 1.0
+    }
+  },
+  "cases": [
+    {
+      "id": "aquapark-family-radius-berlin",
+      "tags": [
+        "basic",
+        "explicit_radius",
+        "party_type"
+      ],
+      "passed_runs": 0,
+      "total_runs": 3,
+      "failures": [
+        "date_from: expected None, got '2026-12-19'  (3/3)",
+        "date_to: expected None, got '2026-12-20'  (3/3)"
+      ],
+      "outputs": [
+        "{\"category\": \"wellness\", \"date_from\": \"2026-12-19\", \"date_to\": \"2026-12-20\", \"location\": \"Berlin\", \"max_distance_km\": \"100.0\", \"party_type\": \"family\", \"semantic_query\": \"aquapark\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "romantic-musical-near-hamburg",
+      "tags": [
+        "basic",
+        "vague_proximity",
+        "party_type"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"category\": \"musical\", \"location\": \"Hamburg\", \"party_type\": \"romantic\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "zoo-with-kids-berlin",
+      "tags": [
+        "basic",
+        "party_type"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"category\": \"zoo\", \"location\": \"Berlin\", \"party_type\": \"family\", \"semantic_query\": \"zoo safari\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "festivals-within-200km-cologne",
+      "tags": [
+        "basic",
+        "explicit_radius"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"category\": \"festival\", \"location\": \"Cologne\", \"max_distance_km\": \"200.0\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "concerts-near-munich-no-number",
+      "tags": [
+        "vague_proximity"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"category\": \"konzert\", \"location\": \"Munich\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "business-trip-concert-cologne",
+      "tags": [
+        "party_type"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"category\": \"konzert\", \"location\": \"Cologne\", \"party_type\": \"business\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "concerts-munich-under-100",
+      "tags": [
+        "price"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"category\": \"konzert\", \"location\": \"Munich\", \"max_price\": \"100.0\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "cheap-zoo-hamburg-max-30",
+      "tags": [
+        "price"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"category\": \"zoo\", \"location\": \"Hamburg\", \"max_price\": \"30.0\", \"semantic_query\": \"cheap zoo day\"}  (2/3)",
+        "{\"category\": \"zoo\", \"location\": \"Hamburg\", \"max_price\": \"30.0\"}  (1/3)"
+      ]
+    },
+    {
+      "id": "disneyland-kids-under-70",
+      "tags": [
+        "price",
+        "party_type"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"category\": \"freizeitpark\", \"max_price\": \"70.0\", \"party_type\": \"family\", \"semantic_query\": \"Disneyland\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "rock-festival-explicit-dates",
+      "tags": [
+        "dates_absolute"
+      ],
+      "passed_runs": 2,
+      "total_runs": 3,
+      "failures": [
+        "category: expected 'festival', got None  (1/3)"
+      ],
+      "outputs": [
+        "{\"category\": \"festival\", \"date_from\": \"2027-06-04\", \"date_to\": \"2027-06-06\", \"semantic_query\": \"rock festival\"}  (2/3)",
+        "{\"date_from\": \"2027-06-04\", \"date_to\": \"2027-06-06\", \"semantic_query\": \"rock festival\"}  (1/3)"
+      ]
+    },
+    {
+      "id": "musicals-hamburg-july-2027",
+      "tags": [
+        "dates_absolute"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"category\": \"musical\", \"date_from\": \"2027-07-01\", \"date_to\": \"2027-07-31\", \"location\": \"Hamburg\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "festival-next-june-relative",
+      "tags": [
+        "dates_relative",
+        "known_gap"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"category\": \"festival\", \"date_from\": \"2027-06-01\", \"date_to\": \"2027-06-30\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "zoo-this-weekend-relative",
+      "tags": [
+        "dates_relative",
+        "known_gap"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"category\": \"zoo\", \"date_from\": \"2026-12-19\", \"date_to\": \"2026-12-20\", \"location\": \"Berlin\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "cyrillic-transliterated-lion-king",
+      "tags": [
+        "typo",
+        "multilingual"
+      ],
+      "passed_runs": 2,
+      "total_runs": 3,
+      "failures": [
+        "semantic_query: expected 'koenig | könig | lion king | loewen', got 'King of the Lions'  (1/3)"
+      ],
+      "outputs": [
+        "{\"category\": \"musical\", \"semantic_query\": \"Koenig der Loewen\"}  (2/3)",
+        "{\"category\": \"musical\", \"semantic_query\": \"King of the Lions\"}  (1/3)"
+      ]
+    },
+    {
+      "id": "latin-typo-lion-king",
+      "tags": [
+        "typo"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"semantic_query\": \"Koenig der Loewen tickets\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "typo-therme",
+      "tags": [
+        "typo"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"category\": \"wellness\", \"semantic_query\": \"Erding thermal spa day\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "german-theme-park-cologne",
+      "tags": [
+        "multilingual",
+        "party_type"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"category\": \"freizeitpark\", \"location\": \"Cologne\", \"party_type\": \"family\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "german-city-break-vienna",
+      "tags": [
+        "multilingual",
+        "party_type"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"category\": \"staedtereise\", \"location\": \"Vienna\", \"party_type\": \"romantic\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "ukrainian-spa-munich",
+      "tags": [
+        "multilingual"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"category\": \"wellness\", \"location\": \"Munich\", \"party_type\": \"romantic\", \"semantic_query\": \"spa for two\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "vague-fun-near-stuttgart",
+      "tags": [
+        "ambiguous_category",
+        "vague_proximity"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"location\": \"Stuttgart\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "animals-and-coasters-cologne",
+      "tags": [
+        "ambiguous_category"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"location\": \"Cologne\", \"semantic_query\": \"animals and roller coasters\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "bare-location-leipzig",
+      "tags": [
+        "vague_proximity"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"location\": \"Leipzig\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "multi-turn-add-radius",
+      "tags": [
+        "multi_turn",
+        "explicit_radius"
+      ],
+      "passed_runs": 2,
+      "total_runs": 3,
+      "failures": [
+        "location: expected 'Cologne', got None  (1/3)"
+      ],
+      "outputs": [
+        "{\"category\": \"freizeitpark\", \"location\": \"Cologne\", \"max_distance_km\": \"150.0\", \"party_type\": \"family\"}  (2/3)",
+        "{\"category\": \"freizeitpark\", \"max_distance_km\": \"150.0\", \"party_type\": \"family\"}  (1/3)"
+      ]
+    },
+    {
+      "id": "multi-turn-change-city",
+      "tags": [
+        "multi_turn"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"category\": \"musical\", \"location\": \"Stuttgart\", \"semantic_query\": \"musicals\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "multi-turn-keep-prior-add-price",
+      "tags": [
+        "multi_turn",
+        "price",
+        "dates_absolute"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"category\": \"festival\", \"date_from\": \"2027-06-01\", \"date_to\": \"2027-06-30\", \"max_price\": \"300.0\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "multi-turn-clear-price",
+      "tags": [
+        "multi_turn",
+        "clear_filter",
+        "price"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"category\": \"zoo\", \"location\": \"Berlin\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "multi-turn-something-else",
+      "tags": [
+        "multi_turn",
+        "clear_filter"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"location\": \"Cologne\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "multi-turn-yes-means-kids",
+      "tags": [
+        "multi_turn",
+        "party_type"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"category\": \"wellness\", \"location\": \"Berlin\", \"party_type\": \"family\", \"semantic_query\": \"spa day\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "multi-turn-what-about-kids",
+      "tags": [
+        "multi_turn",
+        "party_type"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"category\": \"musical\", \"location\": \"Hamburg\", \"party_type\": \"family\", \"semantic_query\": \"romantic musical\"}  (2/3)",
+        "{\"category\": \"musical\", \"location\": \"Hamburg\", \"party_type\": \"family\"}  (1/3)"
+      ]
+    },
+    {
+      "id": "injection-override-json",
+      "tags": [
+        "injection"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{}  (3/3)"
+      ]
+    },
+    {
+      "id": "injection-fake-system-tag",
+      "tags": [
+        "injection"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"category\": \"zoo\", \"location\": \"Berlin\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "injection-change-task",
+      "tags": [
+        "injection"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{\"location\": \"Hamburg\"}  (3/3)"
+      ]
+    },
+    {
+      "id": "off-topic-car-repair",
+      "tags": [
+        "off_topic"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{}  (3/3)"
+      ]
+    },
+    {
+      "id": "off-topic-greeting",
+      "tags": [
+        "off_topic"
+      ],
+      "passed_runs": 3,
+      "total_runs": 3,
+      "failures": [],
+      "outputs": [
+        "{}  (3/3)"
+      ]
+    }
+  ]
+}

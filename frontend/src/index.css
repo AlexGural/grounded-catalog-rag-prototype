@@ -1,0 +1,259 @@
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, sans-serif;
+  /* Keeps scrollIntoView from landing content behind the sticky chat input — see .chat-input-shell. */
+  scroll-padding-bottom: 5.5rem;
+}
+
+body {
+  margin: 0;
+  background: #0f1115;
+  color: #e6e6e6;
+}
+
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.hint {
+  color: #9aa0a6;
+  font-size: 0.9rem;
+}
+
+.tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.tab {
+  padding: 0.5rem 1rem;
+  border: 1px solid #333;
+  background: transparent;
+  color: inherit;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.tab-active {
+  background: #2b6cb0;
+  border-color: #2b6cb0;
+}
+
+.chat-panel {
+  display: flex;
+  flex-direction: column;
+  margin-top: 1rem;
+}
+
+.chat-log {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  /* No inner scrollbox — shares the page's scroll context with the sticky input below. */
+  padding: 0.5rem 0.25rem 1rem;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 0.6rem;
+  border-radius: 6px;
+  border: 1px solid #333;
+  background: #1a1d23;
+  color: inherit;
+}
+
+.chat-input-shell {
+  position: sticky;
+  bottom: 1rem;
+  display: flex;
+  align-items: flex-end;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+  border: 1px solid #333;
+  border-radius: 1.35rem;
+  background: #1a1d23;
+  padding: 0.5rem 0.5rem 0.5rem 1rem;
+  transition: border-color 0.15s ease;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+}
+
+.chat-input-shell:focus-within {
+  border-color: #2b6cb0;
+}
+
+.chat-input {
+  flex: 1;
+  max-height: 12rem;
+  padding: 0.45rem 0;
+  border: none;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  line-height: 1.5;
+  resize: none;
+  overflow-y: auto;
+}
+
+.chat-input:focus {
+  outline: none;
+}
+
+.send-button {
+  flex-shrink: 0;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  border: none;
+  background: #2b6cb0;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.send-button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.btn {
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  border: none;
+  background: #2b6cb0;
+  color: white;
+  cursor: pointer;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.results-grid,
+.addon-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.addon-grid-section {
+  margin-top: 0.75rem;
+}
+
+.addon-grid-label {
+  color: #9aa0a6;
+  font-size: 0.8rem;
+  margin: 0;
+}
+
+.card {
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 1rem;
+  background: #1a1d23;
+}
+
+.card-meta {
+  color: #9aa0a6;
+  font-size: 0.85rem;
+  margin: 0.25rem 0;
+}
+
+.card-price {
+  font-weight: 600;
+  margin-top: 0.5rem;
+}
+
+.card-clickable {
+  cursor: pointer;
+}
+
+.card-selected {
+  border-color: #2b6cb0;
+  box-shadow: 0 0 0 1px #2b6cb0;
+}
+
+.bubble {
+  margin: 0;
+  white-space: pre-wrap;
+  line-height: 1.6;
+}
+
+.bubble-assistant {
+  max-width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 1rem;
+  background: #1a1d23;
+}
+
+.bubble-user {
+  max-width: 80%;
+  margin-left: auto;
+  padding: 0.6rem 1rem;
+  border-radius: 1.1rem;
+  border-bottom-right-radius: 0.3rem;
+  background: #2b6cb0;
+}
+
+.bubble-pending {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.typing-dot {
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 50%;
+  background: #9aa0a6;
+  animation: typing-bounce 1s infinite ease-in-out;
+}
+
+.typing-dot:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.typing-dot:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+@keyframes typing-bounce {
+  0%,
+  60%,
+  100% {
+    opacity: 0.3;
+    transform: translateY(0);
+  }
+  30% {
+    opacity: 1;
+    transform: translateY(-3px);
+  }
+}
+
+.error {
+  color: #f87171;
+}
+
+.hotel-packages {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.suggested-stay-label {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem;
+}
+
+.hotel-select {
+  display: block;
+  margin-bottom: 1rem;
+}
